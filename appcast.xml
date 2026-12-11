@@ -2,5 +2,57 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Deck</title>
+        <item>
+            <title>1.20261211.182853</title>
+            <pubDate>Fri, 11 Dec 2026 18:29:51 -0500</pubDate>
+            <sparkle:version>1.20261211.182853</sparkle:version>
+            <sparkle:shortVersionString>1.20261211.182853</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>App Updates: Name release.sh as the way a change reaches Deck</li>
+<li>App Updates: Revert publishing releases unnotarized</li>
+<li>App Updates: Publish releases unnotarized when no Developer ID signs them</li>
+<li>Deck Refresh: Hide Jira Projects in Search settings off a Jira tracker</li>
+<li>Deck Refresh: List only the project's own sources in Search settings</li>
+<li>Liquid Glass: Retake the menu files' floors after the registry move</li>
+<li>Liquid Glass: Name New Connection's entries by their kind's id</li>
+<li>Deck Refresh: Strip the welcome page down to its company cards</li>
+<li>Liquid Glass: Raise the floors to phase 1's green gate</li>
+<li>Liquid Glass: Retake the floors of MacStyle and CoreAudioObjects</li>
+<li>Liquid Glass: Test Christmas's chart colours in light and dark</li>
+<li>Fix Tests: Regenerate the project with the iPad's new test files</li>
+<li>Fix Tests: Test the iPad's Mattermost clients and their memory</li>
+<li>Fix Tests: Drop a fallback no company member can reach</li>
+<li>Fix Tests: Test what each company folder problem says</li>
+<li>Fix Tests: Test that companies are listed by name</li>
+<li>Fix Tests: Test the iPad's Mattermost tab in its lens</li>
+<li>Fix Tests: Test the iPad's Mattermost and Bitrix24 rows from the Mac</li>
+<li>Fix Tests: Test a meeting whose transcript fails</li>
+<li>Fix Tests: Test a found folder joined to its repository by address</li>
+<li>Fix Tests: Test where several clones go</li>
+<li>Fix Tests: Test a company's settings opened in the window</li>
+<li>Fix Tests: Test a company's settings opened from a project's</li>
+<li>Fix Tests: Test a company's menu on the welcome page</li>
+<li>Fix Tests: Test New Project's notes folder, found or chosen</li>
+<li>Fix Tests: Test New Project in a company</li>
+<li>Fix Tests: Test the iPad's Mattermost memory names, as phase 1 does</li>
+<li>Fix Tests: Test the line PaneEdge draws</li>
+<li>Fix Tests: Test the order of all-day events on one day</li>
+<li>Fix Tests: Test that the sooner of two calls starting comes first</li>
+<li>Fix Tests: Test which errors are a cancellation</li>
+<li>Fix Tests: Test the copies made of files the iPad's picker hands over</li>
+<li>Liquid Glass: Read a calendar's colour through HexColor</li>
+<li>Liquid Glass: Move main's new font sizes onto DeckStyle's type scale</li>
+<li>Liquid Glass: Raise DeckCalendar's minimum macOS to 26</li>
+<li>Fix Tests: Read a placed project's chosen notes with no uncalled closure</li>
+<li>Fix Tests: Test TokenKeychain in DeckCore's own tests</li>
+<li>Fix Tests: Test the call page read while a meeting records</li>
+<li>Fix Tests: Say why the sign-in session and calendar observer are kept</li>
+<li>Fix Tests: Remove TelemostConference's id, which nothing reads</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261211.182853/Deck-1.20261211.182853.zip" length="29331753" type="application/octet-stream" sparkle:edSignature="RmEyMfMmpL7TzShhQMAEq71ybFsdaLXm2oAgfOSjIUDAExljwsMGwuriwNwSZ58mE3311qMDPIXNDtMzgvYjCg=="/>
+        </item>
     </channel>
 </rss>

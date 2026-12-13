@@ -3,6 +3,24 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261213.110414</title>
+            <pubDate>Sun, 13 Dec 2026 11:04:44 -0500</pubDate>
+            <sparkle:channel>dev</sparkle:channel>
+            <sparkle:version>1.20261213.110414</sparkle:version>
+            <sparkle:shortVersionString>1.20261213.110414</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Yandex Calendar Only: Cover CalendarAccount in DeckCalendar's own tests</li>
+<li>Yandex Calendar Only: Name the account choice in the README</li>
+<li>Yandex Calendar Only: Choose the calendar accounts in Settings › General</li>
+<li>Yandex Calendar Only: Read only the macOS Calendar accounts chosen</li>
+<li>Yandex Calendar Only: Add CalendarAccountChoice to DeckCalendar</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.110414/Deck-1.20261213.110414.zip" length="31131264" type="application/octet-stream" sparkle:edSignature="NQGn8Zlydh7OOK0B3KIrCVGKwCuyrTNum9Em6PJ5eeaYKjXGvUxSaiT0/aSnL5dXFcjme8R0q9e8gT3/a/fmAA=="/>
+        </item>
+        <item>
             <title>1.20261213.102429</title>
             <pubDate>Sun, 13 Dec 2026 10:25:06 -0500</pubDate>
             <sparkle:version>1.20261213.102429</sparkle:version>
@@ -12,7 +30,7 @@
             <description><![CDATA[<ul>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.102429/Deck-1.20261213.102429.zip" length="31111336" type="application/octet-stream" sparkle:edSignature="24iUIN+yff22l77MwE8t9NpWJrD/ZCabs6mUUQ+YT5kv8hGr3qbBTM8BX6KFE+JKpJnxT9JGxR885VOWANC6Bw=="/>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.110414/Deck-1.20261213.102429.zip" length="31111336" type="application/octet-stream" sparkle:edSignature="24iUIN+yff22l77MwE8t9NpWJrD/ZCabs6mUUQ+YT5kv8hGr3qbBTM8BX6KFE+JKpJnxT9JGxR885VOWANC6Bw=="/>
         </item>
         <item>
             <title>1.20261212.235258</title>
@@ -32,7 +50,7 @@
 <li>Relay Links: Show the relay's link states from its TXT record</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.102429/Deck-1.20261212.235258.zip" length="31111345" type="application/octet-stream" sparkle:edSignature="xXAr/Y3TZFjsLOt6/IYlG7Ve4YbjFXIZluY8G4qPQOvrUEgMsyVNFTajUJeRVh6rk8UVuFucQ2frhr4svAc1AQ=="/>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.110414/Deck-1.20261212.235258.zip" length="31111345" type="application/octet-stream" sparkle:edSignature="xXAr/Y3TZFjsLOt6/IYlG7Ve4YbjFXIZluY8G4qPQOvrUEgMsyVNFTajUJeRVh6rk8UVuFucQ2frhr4svAc1AQ=="/>
         </item>
         <item>
             <title>1.20261212.142402</title>

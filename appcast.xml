@@ -3,6 +3,26 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261212.235258</title>
+            <pubDate>Sat, 12 Dec 2026 23:53:33 -0500</pubDate>
+            <sparkle:channel>dev</sparkle:channel>
+            <sparkle:version>1.20261212.235258</sparkle:version>
+            <sparkle:shortVersionString>1.20261212.235258</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>RDP Moscow Time: Hold the coverage floors the change had lowered</li>
+<li>RDP Moscow Time: Name WindowsAppZone in the README's map</li>
+<li>RDP Moscow Time: Open remote desktops in Windows App on Moscow time</li>
+<li>Relay Links: Cover a waking link two blockers want in the gate's connect</li>
+<li>Relay Links: Name a VPN's links record in its settings</li>
+<li>Relay Links: Choose the link a thing needs in its editor</li>
+<li>Relay Links: Show the relay's link states from its TXT record</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261212.235258/Deck-1.20261212.235258.zip" length="31111345" type="application/octet-stream" sparkle:edSignature="xXAr/Y3TZFjsLOt6/IYlG7Ve4YbjFXIZluY8G4qPQOvrUEgMsyVNFTajUJeRVh6rk8UVuFucQ2frhr4svAc1AQ=="/>
+        </item>
+        <item>
             <title>1.20261212.215843</title>
             <pubDate>Sat, 12 Dec 2026 21:59:18 -0500</pubDate>
             <sparkle:channel>dev</sparkle:channel>
@@ -47,7 +67,7 @@
 <li>AI in Deck: Move Stamp into DeckCore for the guidelines package to share</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261212.215843/Deck-1.20261212.215843.zip" length="31034558" type="application/octet-stream" sparkle:edSignature="iUl+VYcfjrR7ek5t4kj+zrh6WyhIhzeAQN8pu1h5XkeeLufzoPGzFxmOMJLDZl4LCNYf0bUWmzL1R1NvrjYzCg=="/>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261212.235258/Deck-1.20261212.215843.zip" length="31034558" type="application/octet-stream" sparkle:edSignature="iUl+VYcfjrR7ek5t4kj+zrh6WyhIhzeAQN8pu1h5XkeeLufzoPGzFxmOMJLDZl4LCNYf0bUWmzL1R1NvrjYzCg=="/>
         </item>
         <item>
             <title>1.20261212.142402</title>

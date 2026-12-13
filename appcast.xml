@@ -3,6 +3,53 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261212.215843</title>
+            <pubDate>Sat, 12 Dec 2026 21:59:18 -0500</pubDate>
+            <sparkle:channel>dev</sparkle:channel>
+            <sparkle:version>1.20261212.215843</sparkle:version>
+            <sparkle:shortVersionString>1.20261212.215843</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>AI in Deck: Describe the AI screen in the README and the agents' guides</li>
+<li>AI in Deck: Keep the old AI bridge out with a source rule</li>
+<li>AI in Deck: Stop saying AI forgets a deleted project</li>
+<li>AI in Deck: Remove the deck://terminal bridge to the old AI app</li>
+<li>AI in Deck: Cover the AI screen's page and fixes in DeckGuidelines' tests</li>
+<li>AI in Deck: Draw the iPad's sidebar foot in its own tests</li>
+<li>AI in Deck: Fix the Open in AI check that still expected ai://</li>
+<li>AI in Deck: Drop the sender name KeyFocusTests never reads</li>
+<li>AI in Deck: Draw Stages and a project's page on the AI screen</li>
+<li>AI in Deck: Give the guidelines model Stages' details and a project's page</li>
+<li>AI in Deck: Remove what only AI's own views read from DeckGuidelines</li>
+<li>AI in Deck: Draw the Matrix on the AI screen</li>
+<li>AI in Deck: Type a line into a project's terminal through Terminals</li>
+<li>AI in Deck: Give the guidelines model the Matrix's menus, details and sheets</li>
+<li>Relay Gate: Cover a project left with only unreadable integrations</li>
+<li>Relay Gate: Switch every macOS VPN through scutil without the L2TP path</li>
+<li>AI in Deck: Show AI at the iPad's sidebar foot</li>
+<li>AI in Deck: Add the standard and Ask Claude to Settings › AI</li>
+<li>AI in Deck: Add the AI screen to Deck's window</li>
+<li>AI in Deck: Draw AI's icon and its Matrix and Stages tiles</li>
+<li>AI in Deck: Give the guidelines model what the AI screen reads</li>
+<li>AI in Deck: Set DeckGuidelines' coverage floor from its first green run</li>
+<li>AI in Deck: Hold DeckGuidelines to core, commands and projects</li>
+<li>AI in Deck: Fold the installer's two removal steps into one helper</li>
+<li>AI in Deck: Compile the ticket key pattern without try!</li>
+<li>AI in Deck: Read the installs file outside the main-actor model</li>
+<li>AI in Deck: Split GuidelineScanner's file and fact readers into extensions</li>
+<li>AI in Deck: Test the guidelines model's flows end to end</li>
+<li>AI in Deck: Rename the guidelines model's pipeline to stages</li>
+<li>AI in Deck: Count installs found where Deck puts them as Deck's own</li>
+<li>AI in Deck: Add the DeckGuidelines package ported from the AI app</li>
+<li>AI in Deck: Test how DeckProjects links a project's notes folder</li>
+<li>AI in Deck: Add the guidelines matrix switches to ProjectsStore</li>
+<li>AI in Deck: Move Stamp into DeckCore for the guidelines package to share</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261212.215843/Deck-1.20261212.215843.zip" length="31034558" type="application/octet-stream" sparkle:edSignature="iUl+VYcfjrR7ek5t4kj+zrh6WyhIhzeAQN8pu1h5XkeeLufzoPGzFxmOMJLDZl4LCNYf0bUWmzL1R1NvrjYzCg=="/>
+        </item>
+        <item>
             <title>1.20261212.142402</title>
             <pubDate>Sat, 12 Dec 2026 14:24:45 -0500</pubDate>
             <sparkle:version>1.20261212.142402</sparkle:version>

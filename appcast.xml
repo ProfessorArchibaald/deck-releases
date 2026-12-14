@@ -3,6 +3,21 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261214.072200</title>
+            <pubDate>Mon, 14 Dec 2026 07:22:30 -0500</pubDate>
+            <sparkle:version>1.20261214.072200</sparkle:version>
+            <sparkle:shortVersionString>1.20261214.072200</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Quiet GitLab: Send glab's GitLab requests over one shared session</li>
+<li>Quiet GitLab: Remove Pipelines</li>
+<li>Quiet GitLab: Pause the shown-only polls while nobody is at the Mac</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261214.072200/Deck-1.20261214.072200.zip" length="30468317" type="application/octet-stream" sparkle:edSignature="01PGmFxel9mV84XFbzn192eEtqx3LZWHON5BKJ5ZMt3xG0TQUkZu+1J0uabVy5N1RJxGSaszsL4BcOyLasvUAQ=="/>
+        </item>
+        <item>
             <title>1.20261213.215039</title>
             <pubDate>Sun, 13 Dec 2026 21:51:14 -0500</pubDate>
             <sparkle:version>1.20261213.215039</sparkle:version>
@@ -27,19 +42,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.214220/Deck-1.20261213.214220.zip" length="31228860" type="application/octet-stream" sparkle:edSignature="CfPvMc+N8W4Itgu7Oo74+zylVfm8KM53BJAPMAuTiYqi94zn3OplzBn9WtbaMs8UPCsZ2SqsHi4UoyEz4OzrAA=="/>
-        </item>
-        <item>
-            <title>1.20261213.210750</title>
-            <pubDate>Sun, 13 Dec 2026 21:08:25 -0500</pubDate>
-            <sparkle:version>1.20261213.210750</sparkle:version>
-            <sparkle:shortVersionString>1.20261213.210750</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Companies: Show an unreachable quiet page tile dimmed, not hidden</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.210750/Deck-1.20261213.210750.zip" length="31227471" type="application/octet-stream" sparkle:edSignature="vICzWap0ADRC6bLJzUk2uK/7p//c0SH0vnSgpsC+n19soJg2OlqEMuSWbquNoyK/EKExzEty7315sMj3c9qvBw=="/>
         </item>
         <item>
             <title>1.20261213.110414</title>

@@ -3,6 +3,27 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261214.120035</title>
+            <pubDate>Mon, 14 Dec 2026 12:01:10 -0500</pubDate>
+            <sparkle:version>1.20261214.120035</sparkle:version>
+            <sparkle:shortVersionString>1.20261214.120035</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Quiet GitLab: Read the storage before the storage menu's catalogue pictures</li>
+<li>Quiet GitLab: Keep the storage menu's used bar one height in every look</li>
+<li>Quiet GitLab: Put the storage menu's disk and Trash on a card</li>
+<li>Fix Tests: Fix a notifications test failing once its dates aged</li>
+<li>Companies: Drop SidebarSpacingTests' hosting view with its window</li>
+<li>Companies: Fix the crash of a view that outlives DeckServices</li>
+<li>Companies: Expect six sidebar rows in SidebarSpacingTests</li>
+<li>Companies: List a company's projects in its General settings</li>
+<li>Companies: Open a company of one's settings from its gear</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261214.120035/Deck-1.20261214.120035.zip" length="30473955" type="application/octet-stream" sparkle:edSignature="vajALXymE0KxG7Z9uvOqI+L7YXCGg755fYJE2zXRYK8FtFQHG3rhxvsodgB1jHCK0ox7zfALxVJiTOxtBsh0DA=="/>
+        </item>
+        <item>
             <title>1.20261214.072200</title>
             <pubDate>Mon, 14 Dec 2026 07:22:30 -0500</pubDate>
             <sparkle:version>1.20261214.072200</sparkle:version>
@@ -29,19 +50,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.215039/Deck-1.20261213.215039.zip" length="31228380" type="application/octet-stream" sparkle:edSignature="v+sxNVd4LiDgMC2J9xwTJisMoyE4liRjoMAj2GTG6eOKJYOc2YA5tA/BZaT/cAuTKtqXsqxMLAE/eWp/0dAQCA=="/>
-        </item>
-        <item>
-            <title>1.20261213.214220</title>
-            <pubDate>Sun, 13 Dec 2026 21:42:55 -0500</pubDate>
-            <sparkle:version>1.20261213.214220</sparkle:version>
-            <sparkle:shortVersionString>1.20261213.214220</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Companies: Move Meetings and Calendar into the sidebar's Services</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.214220/Deck-1.20261213.214220.zip" length="31228860" type="application/octet-stream" sparkle:edSignature="CfPvMc+N8W4Itgu7Oo74+zylVfm8KM53BJAPMAuTiYqi94zn3OplzBn9WtbaMs8UPCsZ2SqsHi4UoyEz4OzrAA=="/>
         </item>
         <item>
             <title>1.20261213.110414</title>

@@ -3,6 +3,19 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261213.210750</title>
+            <pubDate>Sun, 13 Dec 2026 21:08:25 -0500</pubDate>
+            <sparkle:version>1.20261213.210750</sparkle:version>
+            <sparkle:shortVersionString>1.20261213.210750</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Companies: Show an unreachable quiet page tile dimmed, not hidden</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.210750/Deck-1.20261213.210750.zip" length="31227471" type="application/octet-stream" sparkle:edSignature="vICzWap0ADRC6bLJzUk2uK/7p//c0SH0vnSgpsC+n19soJg2OlqEMuSWbquNoyK/EKExzEty7315sMj3c9qvBw=="/>
+        </item>
+        <item>
             <title>1.20261213.203904</title>
             <pubDate>Sun, 13 Dec 2026 20:39:39 -0500</pubDate>
             <sparkle:version>1.20261213.203904</sparkle:version>
@@ -27,26 +40,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.201344/Deck-1.20261213.201344.zip" length="31212843" type="application/octet-stream" sparkle:edSignature="SO2qmPccxwvuNSKDgg8IZySSz6qb/LXvxtflIZTUPMvoYz5ubHXhG+XaeXQxK/nN+xmpE0Iay8XECRd+mNtBCQ=="/>
-        </item>
-        <item>
-            <title>1.20261213.170436</title>
-            <pubDate>Sun, 13 Dec 2026 17:05:10 -0500</pubDate>
-            <sparkle:version>1.20261213.170436</sparkle:version>
-            <sparkle:shortVersionString>1.20261213.170436</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Web Tabs: Format WebTab as swift-format lays it out</li>
-<li>Web Tabs: Raise WebTabTests to the gate's rules and floors</li>
-<li>Web Tabs: Map Deck/Web to WebTabTests in scripts/test-map</li>
-<li>Web Tabs: Ask through TabWorld for what a page hands to the Mac</li>
-<li>Web Tabs: Describe web tabs in the README</li>
-<li>Web Tabs: Cover WebTab and the Opens in choice in WebTabTests</li>
-<li>Web Tabs: Open each bookmark where its Opens in choice says</li>
-<li>Web Tabs: Add WebTab, a bookmark's page in a tab of the workspace</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.170436/Deck-1.20261213.170436.zip" length="31211264" type="application/octet-stream" sparkle:edSignature="V+JhNqqSFc9OmOCEPMFvpOgw4fFiJ82kB8DH17/7+Ex1Te/3HBfaGkufo9azp6R75iX5Lbm8lNjxMxF8SPVtCw=="/>
         </item>
         <item>
             <title>1.20261213.110414</title>

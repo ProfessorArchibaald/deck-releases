@@ -3,6 +3,19 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261213.201344</title>
+            <pubDate>Sun, 13 Dec 2026 20:14:19 -0500</pubDate>
+            <sparkle:version>1.20261213.201344</sparkle:version>
+            <sparkle:shortVersionString>1.20261213.201344</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Companies: Fix Jira missing from a company's Tasks settings</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.201344/Deck-1.20261213.201344.zip" length="31212843" type="application/octet-stream" sparkle:edSignature="SO2qmPccxwvuNSKDgg8IZySSz6qb/LXvxtflIZTUPMvoYz5ubHXhG+XaeXQxK/nN+xmpE0Iay8XECRd+mNtBCQ=="/>
+        </item>
+        <item>
             <title>1.20261213.170436</title>
             <pubDate>Sun, 13 Dec 2026 17:05:10 -0500</pubDate>
             <sparkle:version>1.20261213.170436</sparkle:version>
@@ -51,58 +64,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.110414/Deck-1.20261213.102429.zip" length="31111336" type="application/octet-stream" sparkle:edSignature="24iUIN+yff22l77MwE8t9NpWJrD/ZCabs6mUUQ+YT5kv8hGr3qbBTM8BX6KFE+JKpJnxT9JGxR885VOWANC6Bw=="/>
-        </item>
-        <item>
-            <title>1.20261212.142402</title>
-            <pubDate>Sat, 12 Dec 2026 14:24:45 -0500</pubDate>
-            <sparkle:version>1.20261212.142402</sparkle:version>
-            <sparkle:shortVersionString>1.20261212.142402</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Liquid Glass: Test the shell's keys against Deck's menus only</li>
-<li>Tasks Redesign: Read Tasks' switch without a never-run fallback</li>
-<li>Tasks Redesign: Put the palette rule's reason back under it in keyboard.md</li>
-<li>Tasks Redesign: Name the layouts' keys ⌃⌘1–3 in the README</li>
-<li>Tasks Redesign: Shut every way into Tasks where its module is off</li>
-<li>Tasks Redesign: Draw the filter bar narrowed and in JQL in the catalogue</li>
-<li>Tasks Redesign: Line the Display popover's pickers up in one column</li>
-<li>Tasks Redesign: Look for a calendar's Done in the sheet's own popovers</li>
-<li>Tasks Redesign: Cover a board read whole by a tracker that can't narrow it</li>
-<li>Tasks Redesign: Press the Tasks menu on the issue in front</li>
-<li>Tasks Redesign: Name the New Issue menu VoiceOver read as add</li>
-<li>Tasks Redesign: Test a new release chosen when the list isn't read again</li>
-<li>Tasks Redesign: Cover the trackers' refine and quick-filter defaults</li>
-<li>Tasks Redesign: Remove TasksModel.saveSearch for saveFilter's own</li>
-<li>Tasks Redesign: Remove the Refinements toggles the bar never calls</li>
-<li>Tasks Redesign: Remove sidebarFooterStrip, left without a caller</li>
-<li>Tasks Redesign: Give the filter bar's faces a 24 pt hit area</li>
-<li>Tasks Redesign: Name the Display and sprint pickers VoiceOver read unnamed</li>
-<li>Tasks Redesign: Press a release's menu and sheets, the header and a reminder</li>
-<li>Tasks Redesign: Remove Desk's unused upcoming(after:)</li>
-<li>Tasks Redesign: Cover the desk, releases, tree and views in DeckTracker's tests</li>
-<li>Tasks Redesign: Remove the test imports of DeckTracker left unused</li>
-<li>Tasks Redesign: Show the Display popover in the look catalogue</li>
-<li>Tasks Redesign: Dress the Display popover's heading at one width</li>
-<li>Tasks Redesign: Describe views, layouts and filters in the README</li>
-<li>Tasks Redesign: Reach Display and the bar's search from the Tasks menu</li>
-<li>Tasks Redesign: Draw each view as its own Display popover says</li>
-<li>Companies: Press a tile, a place and the gear in the iPad's company test</li>
-<li>Companies: Test what the final gate found unrun after U7</li>
-<li>Companies: Group Project › Open's companies under a heading</li>
-<li>Companies: Name a lens on screen through Lens.title</li>
-<li>Companies: Drop the switcher's top height</li>
-<li>Companies: Drop the sidebar's commands by project under All</li>
-<li>Companies: Drop the iPad's own project picks</li>
-<li>Companies: Describe the one workspace in the docs</li>
-<li>Companies: Remove the project picks from the code</li>
-<li>Companies: List Notifications by workspace</li>
-<li>Companies: Narrow a company's tabs by project, each by itself</li>
-<li>Companies: Group a company's sidebar by project</li>
-<li>Companies: Show a company whole, with no project picked</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261212.142402/Deck-1.20261212.142402.zip" length="29819272" type="application/octet-stream" sparkle:edSignature="oQU6e1F5kBvfD+x7CVBbP4ymLD1b0KaFhm0nhYrs09zl3+cIZ9gyNT+xnOEc74DORHtL/zz2bpceS4D8uul4BA=="/>
         </item>
     </channel>
 </rss>

@@ -3,6 +3,19 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261213.214220</title>
+            <pubDate>Sun, 13 Dec 2026 21:42:55 -0500</pubDate>
+            <sparkle:version>1.20261213.214220</sparkle:version>
+            <sparkle:shortVersionString>1.20261213.214220</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Companies: Move Meetings and Calendar into the sidebar's Services</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.214220/Deck-1.20261213.214220.zip" length="31228860" type="application/octet-stream" sparkle:edSignature="CfPvMc+N8W4Itgu7Oo74+zylVfm8KM53BJAPMAuTiYqi94zn3OplzBn9WtbaMs8UPCsZ2SqsHi4UoyEz4OzrAA=="/>
+        </item>
+        <item>
             <title>1.20261213.210750</title>
             <pubDate>Sun, 13 Dec 2026 21:08:25 -0500</pubDate>
             <sparkle:version>1.20261213.210750</sparkle:version>
@@ -27,19 +40,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.203904/Deck-1.20261213.203904.zip" length="31229082" type="application/octet-stream" sparkle:edSignature="4L+bK+5XtFr8Qoy9pnR/6k8Z2o2Ydbqkuy46uo8A82vXCDc69xBKjfVbKJm9Iiwoo5z7FbJkoQac9yXLRmcyAg=="/>
-        </item>
-        <item>
-            <title>1.20261213.201344</title>
-            <pubDate>Sun, 13 Dec 2026 20:14:19 -0500</pubDate>
-            <sparkle:version>1.20261213.201344</sparkle:version>
-            <sparkle:shortVersionString>1.20261213.201344</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Companies: Fix Jira missing from a company's Tasks settings</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.201344/Deck-1.20261213.201344.zip" length="31212843" type="application/octet-stream" sparkle:edSignature="SO2qmPccxwvuNSKDgg8IZySSz6qb/LXvxtflIZTUPMvoYz5ubHXhG+XaeXQxK/nN+xmpE0Iay8XECRd+mNtBCQ=="/>
         </item>
         <item>
             <title>1.20261213.110414</title>

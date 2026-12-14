@@ -3,6 +3,19 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261213.203904</title>
+            <pubDate>Sun, 13 Dec 2026 20:39:39 -0500</pubDate>
+            <sparkle:version>1.20261213.203904</sparkle:version>
+            <sparkle:shortVersionString>1.20261213.203904</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Company VPN Light: Re-point a VPN in place, keeping what needs it</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.203904/Deck-1.20261213.203904.zip" length="31229082" type="application/octet-stream" sparkle:edSignature="4L+bK+5XtFr8Qoy9pnR/6k8Z2o2Ydbqkuy46uo8A82vXCDc69xBKjfVbKJm9Iiwoo5z7FbJkoQac9yXLRmcyAg=="/>
+        </item>
+        <item>
             <title>1.20261213.201344</title>
             <pubDate>Sun, 13 Dec 2026 20:14:19 -0500</pubDate>
             <sparkle:version>1.20261213.201344</sparkle:version>
@@ -52,18 +65,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.110414/Deck-1.20261213.110414.zip" length="31131264" type="application/octet-stream" sparkle:edSignature="NQGn8Zlydh7OOK0B3KIrCVGKwCuyrTNum9Em6PJ5eeaYKjXGvUxSaiT0/aSnL5dXFcjme8R0q9e8gT3/a/fmAA=="/>
-        </item>
-        <item>
-            <title>1.20261213.102429</title>
-            <pubDate>Sun, 13 Dec 2026 10:25:06 -0500</pubDate>
-            <sparkle:version>1.20261213.102429</sparkle:version>
-            <sparkle:shortVersionString>1.20261213.102429</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.110414/Deck-1.20261213.102429.zip" length="31111336" type="application/octet-stream" sparkle:edSignature="24iUIN+yff22l77MwE8t9NpWJrD/ZCabs6mUUQ+YT5kv8hGr3qbBTM8BX6KFE+JKpJnxT9JGxR885VOWANC6Bw=="/>
         </item>
     </channel>
 </rss>

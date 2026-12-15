@@ -3,6 +3,20 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261215.083251</title>
+            <pubDate>Tue, 15 Dec 2026 08:33:26 -0500</pubDate>
+            <sparkle:version>1.20261215.083251</sparkle:version>
+            <sparkle:shortVersionString>1.20261215.083251</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Meeting Recorder: Record why a call's page showed no one</li>
+<li>Terminal Keys on Any Layout: Fix ⌃C doing nothing on a Russian layout</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261215.083251/Deck-1.20261215.083251.zip" length="30496082" type="application/octet-stream" sparkle:edSignature="mnnIyp4IcZFa/CF/QneuCauQCuVtn6UperQ6CH+gAvM5QCOMS0TsP3MY/JO53mfFEwlngd8RoIU6S5stpq8WCg=="/>
+        </item>
+        <item>
             <title>1.20261214.120035</title>
             <pubDate>Mon, 14 Dec 2026 12:01:10 -0500</pubDate>
             <sparkle:version>1.20261214.120035</sparkle:version>
@@ -37,19 +51,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261214.072200/Deck-1.20261214.072200.zip" length="30468317" type="application/octet-stream" sparkle:edSignature="01PGmFxel9mV84XFbzn192eEtqx3LZWHON5BKJ5ZMt3xG0TQUkZu+1J0uabVy5N1RJxGSaszsL4BcOyLasvUAQ=="/>
-        </item>
-        <item>
-            <title>1.20261213.215039</title>
-            <pubDate>Sun, 13 Dec 2026 21:51:14 -0500</pubDate>
-            <sparkle:version>1.20261213.215039</sparkle:version>
-            <sparkle:shortVersionString>1.20261213.215039</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Company VPN Light: Draw a VPN's kind as a menu, like Scope beside it</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261213.215039/Deck-1.20261213.215039.zip" length="31228380" type="application/octet-stream" sparkle:edSignature="v+sxNVd4LiDgMC2J9xwTJisMoyE4liRjoMAj2GTG6eOKJYOc2YA5tA/BZaT/cAuTKtqXsqxMLAE/eWp/0dAQCA=="/>
         </item>
         <item>
             <title>1.20261213.110414</title>

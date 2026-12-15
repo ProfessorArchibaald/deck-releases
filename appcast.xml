@@ -3,6 +3,21 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261215.162430</title>
+            <pubDate>Tue, 15 Dec 2026 16:24:59 -0500</pubDate>
+            <sparkle:version>1.20261215.162430</sparkle:version>
+            <sparkle:shortVersionString>1.20261215.162430</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Voice Input: Add Edit › Start Voice Input on ⇧⌘D</li>
+<li>Voice Input: Add a mic to text fields that types what is said</li>
+<li>Voice Input: Load Parakeet once for Meetings and Voice Input</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261215.162430/Deck-1.20261215.162430.zip" length="30527472" type="application/octet-stream" sparkle:edSignature="5zx5SCDYCmLXdZwNBN9IH9J6MldDKFiYDSgAhY7fnw8zTHCS/vUlMThVuBLTdl1EtkM9jENFIkyGLeFaja81DQ=="/>
+        </item>
+        <item>
             <title>1.20261215.083251</title>
             <pubDate>Tue, 15 Dec 2026 08:33:26 -0500</pubDate>
             <sparkle:version>1.20261215.083251</sparkle:version>
@@ -36,21 +51,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261214.120035/Deck-1.20261214.120035.zip" length="30473955" type="application/octet-stream" sparkle:edSignature="vajALXymE0KxG7Z9uvOqI+L7YXCGg755fYJE2zXRYK8FtFQHG3rhxvsodgB1jHCK0ox7zfALxVJiTOxtBsh0DA=="/>
-        </item>
-        <item>
-            <title>1.20261214.072200</title>
-            <pubDate>Mon, 14 Dec 2026 07:22:30 -0500</pubDate>
-            <sparkle:version>1.20261214.072200</sparkle:version>
-            <sparkle:shortVersionString>1.20261214.072200</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Quiet GitLab: Send glab's GitLab requests over one shared session</li>
-<li>Quiet GitLab: Remove Pipelines</li>
-<li>Quiet GitLab: Pause the shown-only polls while nobody is at the Mac</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261214.072200/Deck-1.20261214.072200.zip" length="30468317" type="application/octet-stream" sparkle:edSignature="01PGmFxel9mV84XFbzn192eEtqx3LZWHON5BKJ5ZMt3xG0TQUkZu+1J0uabVy5N1RJxGSaszsL4BcOyLasvUAQ=="/>
         </item>
         <item>
             <title>1.20261213.110414</title>

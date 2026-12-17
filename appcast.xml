@@ -3,6 +3,19 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261217.113014</title>
+            <pubDate>Thu, 17 Dec 2026 11:30:49 -0500</pubDate>
+            <sparkle:version>1.20261217.113014</sparkle:version>
+            <sparkle:shortVersionString>1.20261217.113014</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Terminal Inset: Add a 12 pt gap left of the terminal's first column</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261217.113014/Deck-1.20261217.113014.zip" length="30576183" type="application/octet-stream" sparkle:edSignature="Ks2IGsG6J7hBe622kDJDWqZroaed/KK7TFAU8Ksyogb+F3kei+NyIwqtHUGuuxFuElguJriqCsBu9alyGGUXDg=="/>
+        </item>
+        <item>
             <title>1.20261217.092807</title>
             <pubDate>Thu, 17 Dec 2026 09:28:42 -0500</pubDate>
             <sparkle:version>1.20261217.092807</sparkle:version>
@@ -29,20 +42,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261215.162430/Deck-1.20261215.162430.zip" length="30527472" type="application/octet-stream" sparkle:edSignature="5zx5SCDYCmLXdZwNBN9IH9J6MldDKFiYDSgAhY7fnw8zTHCS/vUlMThVuBLTdl1EtkM9jENFIkyGLeFaja81DQ=="/>
-        </item>
-        <item>
-            <title>1.20261215.083251</title>
-            <pubDate>Tue, 15 Dec 2026 08:33:26 -0500</pubDate>
-            <sparkle:version>1.20261215.083251</sparkle:version>
-            <sparkle:shortVersionString>1.20261215.083251</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Meeting Recorder: Record why a call's page showed no one</li>
-<li>Terminal Keys on Any Layout: Fix ⌃C doing nothing on a Russian layout</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261215.083251/Deck-1.20261215.083251.zip" length="30496082" type="application/octet-stream" sparkle:edSignature="mnnIyp4IcZFa/CF/QneuCauQCuVtn6UperQ6CH+gAvM5QCOMS0TsP3MY/JO53mfFEwlngd8RoIU6S5stpq8WCg=="/>
         </item>
         <item>
             <title>1.20261213.110414</title>

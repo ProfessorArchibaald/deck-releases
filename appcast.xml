@@ -3,6 +3,20 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261229.204914</title>
+            <pubDate>Tue, 29 Dec 2026 20:49:58 -0500</pubDate>
+            <sparkle:version>1.20261229.204914</sparkle:version>
+            <sparkle:shortVersionString>1.20261229.204914</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Global Notifications: Remove the Notifications screen</li>
+<li>Global Notifications: Add Mark All Seen over Nightwatch's list</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261229.204914/Deck-1.20261229.204914.zip" length="29377008" type="application/octet-stream" sparkle:edSignature="/F9oNoZaWIKu2kkwQV5MPeFI4SHwqCjGsJz+HOQ01oPA8bhAO2or2Z4Ul1LmNr67n8pA1IvrdCg8sDjU8yZLDA=="/>
+        </item>
+        <item>
             <title>1.20261229.104701</title>
             <pubDate>Tue, 29 Dec 2026 10:47:37 -0500</pubDate>
             <sparkle:version>1.20261229.104701</sparkle:version>
@@ -15,7 +29,7 @@
 <li>Project Todo: Remove the Todo tab</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261229.104701/Deck-1.20261229.104701.zip" length="29491448" type="application/octet-stream" sparkle:edSignature="sePhgL8NgpXJ3Xio639bnbCF5xa/ApctrvKDOGE4uPBv6DW+9/fBGRDZUNEhkHnwfwH53xt3DKlEmcBkA8DvDw=="/>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261229.204914/Deck-1.20261229.104701.zip" length="29491448" type="application/octet-stream" sparkle:edSignature="sePhgL8NgpXJ3Xio639bnbCF5xa/ApctrvKDOGE4uPBv6DW+9/fBGRDZUNEhkHnwfwH53xt3DKlEmcBkA8DvDw=="/>
         </item>
         <item>
             <title>1.20261217.113014</title>
@@ -29,19 +43,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261217.113014/Deck-1.20261217.113014.zip" length="30576183" type="application/octet-stream" sparkle:edSignature="Ks2IGsG6J7hBe622kDJDWqZroaed/KK7TFAU8Ksyogb+F3kei+NyIwqtHUGuuxFuElguJriqCsBu9alyGGUXDg=="/>
-        </item>
-        <item>
-            <title>1.20261217.092807</title>
-            <pubDate>Thu, 17 Dec 2026 09:28:42 -0500</pubDate>
-            <sparkle:version>1.20261217.092807</sparkle:version>
-            <sparkle:shortVersionString>1.20261217.092807</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Board Settings: Add a board's settings sheet with a rule to hide old Done</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261217.092807/Deck-1.20261217.092807.zip" length="30576156" type="application/octet-stream" sparkle:edSignature="mHyGAPmPzgN8G/SOzMZJ2t4NNMRQHRFfg7gsC79VSaqttF/7YSkF2sBxdgxkXrPvbqpC5agLwpec9/mx/CncDg=="/>
         </item>
         <item>
             <title>1.20261213.110414</title>

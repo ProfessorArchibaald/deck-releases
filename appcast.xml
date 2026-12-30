@@ -3,6 +3,29 @@
     <channel>
         <title>Deck</title>
         <item>
+            <title>1.20261229.223048</title>
+            <pubDate>Tue, 29 Dec 2026 22:31:18 -0500</pubDate>
+            <sparkle:version>1.20261229.223048</sparkle:version>
+            <sparkle:shortVersionString>1.20261229.223048</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Fix Tests: Fix the late Mac's relay test failing when its ready comes first</li>
+<li>Fix Tests: Fix Pulse's hidden test failing when nobody is at the Mac</li>
+<li>AI in Deck: Remove the AI screen</li>
+<li>Fix Tests: Retake GitChrome's floor its removed pipeline badge left</li>
+<li>Fix Tests: Cover the lines below the coverage floors</li>
+<li>Fix Tests: Share one inline Markdown reader between two pages</li>
+<li>Fix Tests: Draw BoardSettingsSheet in the look catalogue</li>
+<li>Fix Tests: Add Voice Input to the lists the source rules check</li>
+<li>Fix Tests: Fix five Mac tests failing on main</li>
+<li>Fix Tests: Guard the dictaphone's state with OSAllocatedUnfairLock</li>
+<li>Fix Tests: Stop tests leaving empty files in ~/Library/Preferences</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261229.223048/Deck-1.20261229.223048.zip" length="28151263" type="application/octet-stream" sparkle:edSignature="1TZPPnJg3iyUc2scQv0JB7xbH2+yc7xIm54fxXNHtCNoDz28qNhXWCzS5wdM5ErRw42dzOwRjoxScMRMljWcAg=="/>
+        </item>
+        <item>
             <title>1.20261229.204914</title>
             <pubDate>Tue, 29 Dec 2026 20:49:58 -0500</pubDate>
             <sparkle:version>1.20261229.204914</sparkle:version>
@@ -14,7 +37,7 @@
 <li>Global Notifications: Add Mark All Seen over Nightwatch's list</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261229.204914/Deck-1.20261229.204914.zip" length="29377008" type="application/octet-stream" sparkle:edSignature="/F9oNoZaWIKu2kkwQV5MPeFI4SHwqCjGsJz+HOQ01oPA8bhAO2or2Z4Ul1LmNr67n8pA1IvrdCg8sDjU8yZLDA=="/>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261229.223048/Deck-1.20261229.204914.zip" length="29377008" type="application/octet-stream" sparkle:edSignature="/F9oNoZaWIKu2kkwQV5MPeFI4SHwqCjGsJz+HOQ01oPA8bhAO2or2Z4Ul1LmNr67n8pA1IvrdCg8sDjU8yZLDA=="/>
         </item>
         <item>
             <title>1.20261229.104701</title>
@@ -29,20 +52,7 @@
 <li>Project Todo: Remove the Todo tab</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261229.204914/Deck-1.20261229.104701.zip" length="29491448" type="application/octet-stream" sparkle:edSignature="sePhgL8NgpXJ3Xio639bnbCF5xa/ApctrvKDOGE4uPBv6DW+9/fBGRDZUNEhkHnwfwH53xt3DKlEmcBkA8DvDw=="/>
-        </item>
-        <item>
-            <title>1.20261217.113014</title>
-            <pubDate>Thu, 17 Dec 2026 11:30:49 -0500</pubDate>
-            <sparkle:version>1.20261217.113014</sparkle:version>
-            <sparkle:shortVersionString>1.20261217.113014</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Terminal Inset: Add a 12 pt gap left of the terminal's first column</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261217.113014/Deck-1.20261217.113014.zip" length="30576183" type="application/octet-stream" sparkle:edSignature="Ks2IGsG6J7hBe622kDJDWqZroaed/KK7TFAU8Ksyogb+F3kei+NyIwqtHUGuuxFuElguJriqCsBu9alyGGUXDg=="/>
+            <enclosure url="https://github.com/ProfessorArchibaald/deck-releases/releases/download/1.20261229.223048/Deck-1.20261229.104701.zip" length="29491448" type="application/octet-stream" sparkle:edSignature="sePhgL8NgpXJ3Xio639bnbCF5xa/ApctrvKDOGE4uPBv6DW+9/fBGRDZUNEhkHnwfwH53xt3DKlEmcBkA8DvDw=="/>
         </item>
         <item>
             <title>1.20261213.110414</title>
